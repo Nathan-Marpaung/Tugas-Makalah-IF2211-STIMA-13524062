@@ -1,0 +1,553 @@
+[
+  {
+    "weapon": "Classic",
+    "type": "Sidearm",
+    "cost": 0,
+    "fire_rate": 6.75,
+    "magazine_capacity": 12,
+    "wall_penetration": "Low",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 78,
+        "10-20m": 78,
+        "20-30m": 78,
+        "30-50m": 62
+      },
+      "body": {
+        "0-10m": 26,
+        "10-20m": 26,
+        "20-30m": 26,
+        "30-50m": 22
+      },
+      "legs": {
+        "0-10m": 22,
+        "10-20m": 22,
+        "20-30m": 22,
+        "30-50m": 18
+      }
+    }
+  },
+  {
+    "weapon": "Shorty",
+    "type": "Sidearm",
+    "cost": 300,
+    "fire_rate": 3.0,
+    "magazine_capacity": 2,
+    "wall_penetration": "Low",
+    "pellets": 15,
+    "damage": {
+      "head": {
+        "0-10m": 22,
+        "10-20m": 12,
+        "20-30m": 6,
+        "30-50m": 6
+      },
+      "body": {
+        "0-10m": 11,
+        "10-20m": 6,
+        "20-30m": 3,
+        "30-50m": 3
+      },
+      "legs": {
+        "0-10m": 9,
+        "10-20m": 5,
+        "20-30m": 2,
+        "30-50m": 2
+      }
+    }
+  },
+  {
+    "weapon": "Frenzy",
+    "type": "Sidearm",
+    "cost": 450,
+    "fire_rate": 10.0,
+    "magazine_capacity": 15,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 78,
+        "10-20m": 78,
+        "20-30m": 63,
+        "30-50m": 63
+      },
+      "body": {
+        "0-10m": 26,
+        "10-20m": 26,
+        "20-30m": 21,
+        "30-50m": 21
+      },
+      "legs": {
+        "0-10m": 22,
+        "10-20m": 22,
+        "20-30m": 17,
+        "30-50m": 17
+      }
+    }
+  },
+  {
+    "weapon": "Ghost",
+    "type": "Sidearm",
+    "cost": 500,
+    "fire_rate": 6.75,
+    "magazine_capacity": 15,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 105,
+        "10-20m": 105,
+        "20-30m": 105,
+        "30-50m": 87
+      },
+      "body": {
+        "0-10m": 30,
+        "10-20m": 30,
+        "20-30m": 30,
+        "30-50m": 25
+      },
+      "legs": {
+        "0-10m": 25,
+        "10-20m": 25,
+        "20-30m": 25,
+        "30-50m": 21
+      }
+    }
+  },
+  {
+    "weapon": "Bandit",
+    "type": "Sidearm",
+    "cost": 600,
+    "fire_rate": 5.1,
+    "magazine_capacity": 8,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 152,
+        "10-20m": 128,
+        "20-30m": 128,
+        "30-50m": 112
+      },
+      "body": {
+        "0-10m": 39,
+        "10-20m": 39,
+        "20-30m": 39,
+        "30-50m": 34
+      },
+      "legs": {
+        "0-10m": 33,
+        "10-20m": 33,
+        "20-30m": 33,
+        "30-50m": 28
+      }
+    }
+  },
+  {
+    "weapon": "Sheriff",
+    "type": "Sidearm",
+    "cost": 800,
+    "fire_rate": 4.0,
+    "magazine_capacity": 6,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 159,
+        "10-20m": 159,
+        "20-30m": 159,
+        "30-50m": 145
+      },
+      "body": {
+        "0-10m": 55,
+        "10-20m": 55,
+        "20-30m": 55,
+        "30-50m": 50
+      },
+      "legs": {
+        "0-10m": 46,
+        "10-20m": 46,
+        "20-30m": 46,
+        "30-50m": 42
+      }
+    }
+  },
+  {
+    "weapon": "Bucky",
+    "type": "Shotgun",
+    "cost": 850,
+    "fire_rate": 1.1,
+    "magazine_capacity": 5,
+    "wall_penetration": "Low",
+    "pellets": 15,
+    "damage": {
+      "head": {
+        "0-10m": 34,
+        "10-20m": 26,
+        "20-30m": 18,
+        "30-50m": 18
+      },
+      "body": {
+        "0-10m": 17,
+        "10-20m": 13,
+        "20-30m": 9,
+        "30-50m": 9
+      },
+      "legs": {
+        "0-10m": 14,
+        "10-20m": 11,
+        "20-30m": 7,
+        "30-50m": 7
+      }
+    }
+  },
+  {
+    "weapon": "Judge",
+    "type": "Shotgun",
+    "cost": 1850,
+    "fire_rate": 3.5,
+    "magazine_capacity": 5,
+    "wall_penetration": "Medium",
+    "pellets": 12,
+    "damage": {
+      "head": {
+        "0-10m": 34,
+        "10-20m": 20,
+        "20-30m": 14,
+        "30-50m": 14
+      },
+      "body": {
+        "0-10m": 17,
+        "10-20m": 10,
+        "20-30m": 7,
+        "30-50m": 7
+      },
+      "legs": {
+        "0-10m": 14,
+        "10-20m": 8,
+        "20-30m": 5,
+        "30-50m": 5
+      }
+    }
+  },
+  {
+    "weapon": "Stinger",
+    "type": "SMG",
+    "cost": 1100,
+    "fire_rate": 16.0,
+    "magazine_capacity": 20,
+    "wall_penetration": "Low",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 67,
+        "10-20m": 67,
+        "20-30m": 57,
+        "30-50m": 57
+      },
+      "body": {
+        "0-10m": 27,
+        "10-20m": 27,
+        "20-30m": 23,
+        "30-50m": 23
+      },
+      "legs": {
+        "0-10m": 23,
+        "10-20m": 23,
+        "20-30m": 19,
+        "30-50m": 19
+      }
+    }
+  },
+  {
+    "weapon": "Spectre",
+    "type": "SMG",
+    "cost": 1600,
+    "fire_rate": 13.33,
+    "magazine_capacity": 30,
+    "wall_penetration": "Low",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 78,
+        "10-20m": 78,
+        "20-30m": 66,
+        "30-50m": 60
+      },
+      "body": {
+        "0-10m": 26,
+        "10-20m": 26,
+        "20-30m": 22,
+        "30-50m": 20
+      },
+      "legs": {
+        "0-10m": 22,
+        "10-20m": 22,
+        "20-30m": 18,
+        "30-50m": 17
+      }
+    }
+  },
+  {
+    "weapon": "Bulldog",
+    "type": "Rifle",
+    "cost": 2050,
+    "fire_rate": 10.0,
+    "magazine_capacity": 24,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 115,
+        "10-20m": 115,
+        "20-30m": 115,
+        "30-50m": 115
+      },
+      "body": {
+        "0-10m": 35,
+        "10-20m": 35,
+        "20-30m": 35,
+        "30-50m": 35
+      },
+      "legs": {
+        "0-10m": 29,
+        "10-20m": 29,
+        "20-30m": 29,
+        "30-50m": 29
+      }
+    }
+  },
+  {
+    "weapon": "Guardian",
+    "type": "Rifle",
+    "cost": 2250,
+    "fire_rate": 5.25,
+    "magazine_capacity": 12,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 195,
+        "10-20m": 195,
+        "20-30m": 195,
+        "30-50m": 195
+      },
+      "body": {
+        "0-10m": 65,
+        "10-20m": 65,
+        "20-30m": 65,
+        "30-50m": 65
+      },
+      "legs": {
+        "0-10m": 49,
+        "10-20m": 49,
+        "20-30m": 49,
+        "30-50m": 49
+      }
+    }
+  },
+  {
+    "weapon": "Phantom",
+    "type": "Rifle",
+    "cost": 2900,
+    "fire_rate": 11.0,
+    "magazine_capacity": 30,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 156,
+        "10-20m": 156,
+        "20-30m": 140,
+        "30-50m": 124
+      },
+      "body": {
+        "0-10m": 39,
+        "10-20m": 39,
+        "20-30m": 35,
+        "30-50m": 31
+      },
+      "legs": {
+        "0-10m": 33,
+        "10-20m": 33,
+        "20-30m": 29,
+        "30-50m": 26
+      }
+    }
+  },
+  {
+    "weapon": "Vandal",
+    "type": "Rifle",
+    "cost": 2900,
+    "fire_rate": 9.75,
+    "magazine_capacity": 25,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 160,
+        "10-20m": 160,
+        "20-30m": 160,
+        "30-50m": 160
+      },
+      "body": {
+        "0-10m": 40,
+        "10-20m": 40,
+        "20-30m": 40,
+        "30-50m": 40
+      },
+      "legs": {
+        "0-10m": 34,
+        "10-20m": 34,
+        "20-30m": 34,
+        "30-50m": 34
+      }
+    }
+  },
+  {
+    "weapon": "Marshal",
+    "type": "Sniper",
+    "cost": 950,
+    "fire_rate": 1.5,
+    "magazine_capacity": 5,
+    "wall_penetration": "Medium",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 202,
+        "10-20m": 202,
+        "20-30m": 202,
+        "30-50m": 202
+      },
+      "body": {
+        "0-10m": 101,
+        "10-20m": 101,
+        "20-30m": 101,
+        "30-50m": 101
+      },
+      "legs": {
+        "0-10m": 85,
+        "10-20m": 85,
+        "20-30m": 85,
+        "30-50m": 85
+      }
+    }
+  },
+  {
+    "weapon": "Outlaw",
+    "type": "Sniper",
+    "cost": 2400,
+    "fire_rate": 2.75,
+    "magazine_capacity": 2,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 238,
+        "10-20m": 238,
+        "20-30m": 238,
+        "30-50m": 238
+      },
+      "body": {
+        "0-10m": 140,
+        "10-20m": 140,
+        "20-30m": 140,
+        "30-50m": 140
+      },
+      "legs": {
+        "0-10m": 119,
+        "10-20m": 119,
+        "20-30m": 119,
+        "30-50m": 119
+      }
+    }
+  },
+  {
+    "weapon": "Operator",
+    "type": "Sniper",
+    "cost": 4700,
+    "fire_rate": 0.6,
+    "magazine_capacity": 5,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 255,
+        "10-20m": 255,
+        "20-30m": 255,
+        "30-50m": 255
+      },
+      "body": {
+        "0-10m": 150,
+        "10-20m": 150,
+        "20-30m": 150,
+        "30-50m": 150
+      },
+      "legs": {
+        "0-10m": 120,
+        "10-20m": 120,
+        "20-30m": 120,
+        "30-50m": 120
+      }
+    }
+  },
+  {
+    "weapon": "Ares",
+    "type": "Heavy",
+    "cost": 1600,
+    "fire_rate": 13.0,
+    "magazine_capacity": 50,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 75,
+        "10-20m": 75,
+        "20-30m": 75,
+        "30-50m": 70
+      },
+      "body": {
+        "0-10m": 30,
+        "10-20m": 30,
+        "20-30m": 30,
+        "30-50m": 28
+      },
+      "legs": {
+        "0-10m": 25,
+        "10-20m": 25,
+        "20-30m": 25,
+        "30-50m": 23
+      }
+    }
+  },
+  {
+    "weapon": "Odin",
+    "type": "Heavy",
+    "cost": 3200,
+    "fire_rate": 12.0,
+    "magazine_capacity": 100,
+    "wall_penetration": "High",
+    "pellets": 1,
+    "damage": {
+      "head": {
+        "0-10m": 95,
+        "10-20m": 95,
+        "20-30m": 95,
+        "30-50m": 77
+      },
+      "body": {
+        "0-10m": 38,
+        "10-20m": 38,
+        "20-30m": 38,
+        "30-50m": 31
+      },
+      "legs": {
+        "0-10m": 32,
+        "10-20m": 32,
+        "20-30m": 32,
+        "30-50m": 26
+      }
+    }
+  }
+]
